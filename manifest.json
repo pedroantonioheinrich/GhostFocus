@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "GhostFocus - Pomodoro & Blocker",
+  "version": "1.0",
+  "description": "Domine seu tempo e elimine distrações. O GhostFocus bloqueia sites improdutivos com um timer Pomodoro integrado e interface personalizada.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "notifications",
+    "tabs"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "GhostFocus.png",
+      "48": "GhostFocus.png",
+      "128": "GhostFocus.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "block_rules",
+        "enabled": false,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "icons": {
+    "16": "GhostFocus.png",
+    "48": "GhostFocus.png",
+    "128": "GhostFocus.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "blocked.js", "GhostFocus.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
