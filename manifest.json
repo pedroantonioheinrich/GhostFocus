@@ -1,11 +1,9 @@
 {
   "manifest_version": 3,
   "name": "GhostFocus - Pomodoro & Blocker",
-  "version": "1.0",
-  "description": "Domine seu tempo e elimine distrações. O GhostFocus bloqueia sites improdutivos com um timer Pomodoro e interface personalizada.",
+  "version": "1.1",
+  "description": "Domine seu tempo e elimine distrações. O GhostFocus bloqueia sites improdutivos com um timer Pomodoro integrado e interface.",
   "permissions": [
-    "storage",
-    "alarms",
     "declarativeNetRequest",
     "declarativeNetRequestFeedback",
     "notifications",
